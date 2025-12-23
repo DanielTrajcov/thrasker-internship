@@ -1,0 +1,227 @@
+---
+import { Image } from "astro:assets";
+import logo from "../assets/logo/dark.svg";
+import phone from "../assets/icons/phone.svg";
+import mail from "../assets/icons/mail.svg";
+import google from "../assets/icons/google.svg";
+import location from "../assets/icons/location.png";
+import clock from "../assets/icons/clock.png";
+import facebook from "../assets/icons/facebook.png";
+---
+
+<header class="w-full font-sans relative z-50">
+  <div
+    class="bg-[#2D2824] text-white py-2 px-4 md:px-12 lg:px-20 border-b border-white/5"
+  >
+    <div
+      class="mx-auto flex flex-col lg:flex-row justify-between items-center text-[10px] md:text-[11px] font-medium tracking-wide gap-3"
+    >
+      <div
+        class="flex flex-col sm:flex-row flex-wrap justify-center items-center gap-x-6 gap-y-2 text-center sm:text-left"
+      >
+        <a
+          href="mailto:info@copperleafcabinets.com"
+          class="flex items-center gap-2 hover:text-[#BA6736] transition-colors"
+        >
+          <Image
+            src={mail}
+            alt=""
+            class="w-3.5 h-3.5 object-contain opacity-70"
+          />
+          <span>info@copperleafcabinets.com</span>
+        </a>
+
+        <div class="flex items-center gap-2 max-w-70 sm:max-w-none">
+          <Image
+            src={location}
+            alt=""
+            class="w-3.5 h-3.5 object-contain opacity-70 shrink-0"
+          />
+          <span>2010 Whitfield Park Loop, Sarasota, FL 34243</span>
+        </div>
+
+        <div class="hidden sm:flex items-center gap-2">
+          <Image
+            src={clock}
+            alt=""
+            class="w-3.5 h-3.5 object-contain opacity-70"
+          />
+          <span>Mon - Fri: 8AM - 5PM</span>
+        </div>
+      </div>
+
+      <div
+        class="flex items-center gap-3 pt-2 lg:pt-0 border-t border-white/10 lg:border-none w-full lg:w-auto justify-center"
+      >
+        <span class="opacity-70 text-[9px] uppercase tracking-widest"
+          >Follow Us On:</span
+        >
+        <div class="flex gap-3">
+          <a href="#" class="hover:opacity-80 transition-opacity">
+            <Image src={facebook} alt="Facebook" class="w-4 h-4" />
+          </a>
+          <a href="#" class="hover:opacity-80 transition-opacity">
+            <Image src={google} alt="Google" class="w-4 h-4" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="bg-white border-b border-gray-100">
+    <div
+      class="mx-auto flex items-center justify-between px-4 md:px-12 lg:px-20 py-4 lg:py-5"
+    >
+      <div class="flex items-center gap-12">
+        <a href="/" class="z-50">
+          <Image src={logo} alt="Logo" class="h-6 md:h-8 w-auto" />
+        </a>
+
+        <ul
+          class="hidden xl:flex items-center gap-8 text-[13px] font-bold uppercase tracking-widest text-[#2D2824]"
+        >
+          <li class="flex items-center gap-2 text-[#BA6736]">
+            <span class="w-4 h-px bg-[#BA6736]"></span>
+            <a href="#home">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="hover:text-[#BA6736] transition-colors"
+              >About Us</a
+            >
+          </li>
+          <li class="group relative flex items-center gap-1 cursor-pointer">
+            <a href="#services" class="hover:text-[#BA6736] transition-colors"
+              >Services</a
+            >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-3 w-3 opacity-50"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="3"
+                d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </li>
+          <li>
+            <a href="#gallery" class="hover:text-[#BA6736] transition-colors"
+              >Gallery</a
+            >
+          </li>
+          <li>
+            <a href="#blog" class="hover:text-[#BA6736] transition-colors"
+              >Blog</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="hover:text-[#BA6736] transition-colors"
+              >Contact</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <div class="flex items-center gap-2 md:gap-3">
+        <a
+          href="tel:9419296216"
+          class="bg-[#2D2824] hover:bg-black p-3 md:py-4 md:px-7 text-white flex items-center gap-3 text-[12px] font-bold uppercase tracking-widest transition-all"
+        >
+          <Image src={phone} alt="" class="w-4 h-4 brightness-200" />
+          <span class="hidden md:inline">(941) 929-6216</span>
+        </a>
+
+        <a
+          href="#"
+          class="hidden sm:block bg-[#BA6736] hover:bg-[#9c562d] py-4 px-5 md:px-7 text-white text-[10px] md:text-[12px] font-bold uppercase tracking-widest transition-all shadow-md text-center"
+        >
+          Free Consultation
+        </a>
+
+        <button
+          id="menu-toggle"
+          class="xl:hidden p-2 text-[#2D2824] relative z-50"
+          aria-label="Toggle Menu"
+        >
+          <svg
+            id="menu-icon-svg"
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-8 w-8"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              id="menu-path"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16m-7 6h7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div
+      id="mobile-menu"
+      class="fixed inset-0 bg-white z-40 translate-x-full transition-transform duration-300 xl:hidden"
+    >
+      <div class="flex flex-col h-full pt-24 px-8 pb-10">
+        <ul
+          class="flex flex-col gap-6 text-xl items-center font-bold uppercase tracking-widest text-[#2D2824]"
+        >
+          <li class="mt-10">
+            <a href="#home" class="text-[#BA6736]">Home</a>
+          </li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="mt-auto pt-10 border-t border-gray-100 flex flex-col gap-4">
+          <a
+            href="#"
+            class="bg-[#BA6736] py-5 px-7 text-white text-center font-bold uppercase tracking-widest"
+          >
+            Book A Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const menuPath = document.getElementById("menu-path");
+
+  if (menuToggle && mobileMenu && menuPath) {
+    menuToggle.addEventListener("click", () => {
+      const isHidden = mobileMenu.classList.contains("translate-x-full");
+
+      if (isHidden) {
+        mobileMenu.classList.remove("translate-x-full");
+        menuPath.setAttribute("d", "M6 18L18 6M6 6l12 12");
+        document.body.style.overflow = "hidden";
+      } else {
+        mobileMenu.classList.add("translate-x-full");
+        menuPath.setAttribute("d", "M4 6h16M4 12h16m-7 6h7");
+        document.body.style.overflow = "auto";
+      }
+    });
+    const mobileLinks = mobileMenu.querySelectorAll("a");
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("translate-x-full");
+        menuPath.setAttribute("d", "M4 6h16M4 12h16m-7 6h7");
+        document.body.style.overflow = "auto";
+      });
+    });
+  }
+</script>
